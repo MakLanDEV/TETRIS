@@ -57,6 +57,10 @@ A simple 2D game known as Tetris, written entirely in Python using the Pygame li
    python main.py
    ```
 
+## AI DISCLOSURE
+
+This project was not written by AI. What you are looking at, is pure human knowledge.
+
 ## License
 
 This project is an independent, open-source Tetris-inspired game. It was created independently and is not affiliated with, endorsed by, or developed by The Tetris Company or the original creators of Tetris.
