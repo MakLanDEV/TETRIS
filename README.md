@@ -2,6 +2,10 @@
 
 A simple 2D game known as Tetris, written entirely in Python using the Pygame library. This is my first graphical game, so it might have some flaws, but I did everything in my power to keep them to a minimum. The optimization isn't great, and lower-end devices might experience lower FPS.
 
+## Live preview
+
+[Click HERE](https://maklandev.github.io/TETRIS/)
+
 ## Screenshots
 
 ![Game screenshot](images/Screenshot1.png)
